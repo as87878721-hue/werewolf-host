@@ -1,0 +1,6 @@
+{
+  "version": "20261204-newroles",
+  "roles": 50,
+  "presets": 3,
+  "knownIssue": "吸血鬼先受照耀後轉正常的死亡時點仍待確認，該互動尚未完成。"
+}

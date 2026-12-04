@@ -1,7 +1,7 @@
 {
-  "version": "20261204-ui-consistency",
+  "version": "20261205-skills-only",
   "roles": 50,
   "presets": 3,
-  "ui": "shared original host layout",
+  "ui": "skill controls only",
   "knownIssue": "吸血鬼先受照耀後轉正常的死亡時點仍待確認，該互動尚未完成。"
 }

@@ -1,3 +1,1 @@
-介面一致性修正版：20261204-ui-consistency
-新舊角色、特殊確認與白天統一操作樣式，單身分不顯示上下牌。
-已知待確認：吸血鬼先受照耀後轉正常的死亡時點。
+Removed extra position and role-description buttons. Mobile interface checks and TypeScript passed. Vampire illumination timing remains pending clarification.

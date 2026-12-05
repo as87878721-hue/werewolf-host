@@ -1,7 +1,7 @@
 {
-  "version": "20261205-less-controls",
+  "version": "20261205-knife-toggle",
   "roles": 50,
   "presets": 3,
-  "ui": "Removed clear-input, global identity registration and audit buttons",
+  "ui": "Wolf registration and knife toggle",
   "knownIssue": "吸血鬼先受照耀後轉正常的死亡時點仍待確認，該互動尚未完成。"
 }

@@ -1,1 +1,1 @@
-118 rule tests, TypeScript, mobile wolf registration toggle and all three board UI flows passed.
+119 rule tests and TypeScript passed. Mobile reproduction rejects outside-circus target 12 and successfully submits inside-circus target 9.

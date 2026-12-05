@@ -1,1 +1,1 @@
-Removed extra position and role-description buttons. Mobile interface checks and TypeScript passed. Vampire illumination timing remains pending clarification.
+TypeScript, mobile interface consistency and all three board UI flows passed. Removed clear input, global registration and audit buttons.

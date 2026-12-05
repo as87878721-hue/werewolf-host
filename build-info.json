@@ -1,7 +1,7 @@
 {
-  "version": "20261205-skills-only",
+  "version": "20261205-less-controls",
   "roles": 50,
   "presets": 3,
-  "ui": "skill controls only",
+  "ui": "Removed clear-input, global identity registration and audit buttons",
   "knownIssue": "吸血鬼先受照耀後轉正常的死亡時點仍待確認，該互動尚未完成。"
 }
